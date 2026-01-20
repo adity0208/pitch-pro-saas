@@ -1,1 +1,5 @@
-"node_modules/\n.env\n__pycache__/\n*.local" 
+node_modules/ 
+.env 
+__pycache__/ 
+*.local 
+.venv/ 
